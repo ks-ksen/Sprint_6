@@ -24,7 +24,7 @@ public class MainPage {
     private By topOrderButton = By.xpath("//button[@class='Button_Button__ra12g' and text()='Заказать']");
 
     // 2. Кнопка "Заказать" внизу страницы
-    private By bottomOrderButton = By.xpath("//button[@class='Button_Button__ra12g' and text()='Заказать']");
+    private By bottomOrderButton = By.xpath("//button[@class='Button_Button__ra12g Button_Middle__1CSJM' and text()='Заказать']");
 
     // 3. Заголовок страницы "Самокат на час"
     private By pageHeader = By.xpath("//div[@class='Home_Header__iJKdX']");

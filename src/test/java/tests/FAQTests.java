@@ -9,7 +9,6 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import pages.MainPage;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class FAQTests {
 
@@ -73,18 +72,4 @@ public class FAQTests {
                 "Текст ответа для вопроса " + (questionIndex + 1) + " не совпадает");
     }
 
-    /**
-     * Дополнительный тест: проверяем, что при клике на стрелку ответ появляется
-     * (не пустой и не null)
-     */
-    @ParameterizedTest
-    @CsvSource({"0", "1", "2", "3", "4", "5", "6", "7"})
-    public void answerShouldBeNotEmptyAfterClickingArrow(int questionIndex) {
-        mainPage.scrollToFaqSection();
-        mainPage.clickFaqArrow(questionIndex);
-        String answerText = mainPage.getFaqAnswerText(questionIndex);
-
-        assertTrue(answerText != null && !answerText.isEmpty(),
-                "Ответ на вопрос " + (questionIndex + 1) + " пустой или отсутствует");
-    }
 }
